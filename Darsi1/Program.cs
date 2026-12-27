@@ -1,5 +1,4 @@
-﻿using System.Data.Common;
-
+﻿
 string Nom = "Ali"; 
 Console.WriteLine($"Nom {Nom}");
 double bread = 4 * 3.50;

@@ -1,3 +1,8 @@
 <Solution>
+  <Project Path="Calculator/Calculator.csproj" Id="e014a4a5-d343-4932-9e5d-f1857a8e2232" />
+  <Project Path="Darsi 2/Movie ticket.csproj" Id="cf84b56e-4786-44a4-9d27-b0e8da68397f" />
   <Project Path="Darsi1/Darsi1.csproj" />
+  <Project Path="Days week/Days week.csproj" Id="3e1de644-3370-4b24-881a-447cf9ded440" />
+  <Project Path="Login/Login.csproj" Id="570bfaf5-42dd-42e8-b5b4-067151f848b2" />
+  <Project Path="Shop/Shop.csproj" Id="0d06dcf9-c7ca-4acf-aa85-1d14defc078e" />
 </Solution>
