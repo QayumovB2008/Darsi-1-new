@@ -1,6 +1,6 @@
 ﻿Console.Write("Your age: ");
-int age = int.Parse(Console.ReadLine());
-if (age > 7) 
+int age = int.Parse(Console.ReadLine()!);
+if (age < 7) 
 {
     Console.WriteLine("Free");
 }
